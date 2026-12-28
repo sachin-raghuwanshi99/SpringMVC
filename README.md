@@ -1,4 +1,3 @@
-@'
 # Student Management System
 
 A Java-based Student Management REST API built using Spring MVC and Embedded Apache Tomcat. This project demonstrates Spring MVC configuration without using Spring Boot.
